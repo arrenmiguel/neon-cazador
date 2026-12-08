@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prueba de archivo local</title>
+<style>
+  html, body { margin: 0; height: 100%; }
+  body {
+    background: #0b3d2e; color: #eafff5;
+    font-family: system-ui, sans-serif;
+    display: flex; align-items: center; justify-content: center;
+    padding: 20px; box-sizing: border-box;
+  }
+  .card {
+    width: min(460px, 100%); background: #0e5a44; border: 2px solid #4be3a4;
+    border-radius: 18px; padding: 22px; text-align: center;
+  }
+  h1 { margin: 0 0 10px; font-size: 22px; }
+  p { margin: 8px 0; font-size: 14px; line-height: 1.5; }
+  code { word-break: break-all; font-size: 12px; color: #b9ffe0; }
+  a.btn {
+    display: block; margin: 18px 0 6px; padding: 16px;
+    background: #4be3a4; color: #06231a; font-weight: 800;
+    text-decoration: none; border-radius: 14px; font-size: 17px;
+  }
+  canvas { margin-top: 14px; border-radius: 10px; background: #06231a; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <h1>✅ El navegador abre archivos locales</h1>
+    <p>Si ves esta tarjeta verde, el problema no es el navegador ni el almacenamiento.</p>
+    <p>Archivo actual:<br><code id="href">(sin JS)</code></p>
+    <canvas id="c" width="120" height="60"></canvas>
+    <a class="btn" href="index.html">ABRIR EL JUEGO</a>
+    <p style="font-size:12px;opacity:.75">El botón abre <code>index.html</code> de esta misma carpeta.</p>
+  </div>
+  <script>
+    document.getElementById('href').textContent = location.href;
+    var c = document.getElementById('c').getContext('2d');
+    c.fillStyle = '#ff5b78';
+    c.fillRect(10, 10, 100, 40);
+    c.fillStyle = '#fff';
+    c.font = '14px monospace';
+    c.fillText('canvas ok', 20, 36);
+  </script>
+</body>
+</html>

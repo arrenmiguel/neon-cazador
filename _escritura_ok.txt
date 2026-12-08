@@ -1,0 +1,2 @@
+Archivo de prueba de escritura de OpenCode. Puedes borrarlo sin problema.
+El juego está en index.html (misma carpeta).
